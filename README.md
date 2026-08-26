@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋. Je suis Abdallah Madmadi
 
-<!--
-**madmadiabdallah21-max/madmadiabdallah21-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant en bachelier Informatique - Développement d'applications
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java / JavaFX
+- Spring Boot
+- SQL
+- JavaScript
+- Git
+- Docker
+
+## Projets
+
+- 🎮 Oxono - Jeu de plateau JavaFX
+- 🌦️ JavaFX Weather App - Application météo avec API REST
+- 🌐 PAE Spring Boot - Application web avec Thymeleaf et SQL
